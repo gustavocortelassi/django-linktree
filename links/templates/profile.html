@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Perfil de {{ username }}</title>
+</head>
+<body>
+
+    <h1>@{{ username }}</h1>
+    <hr>
+
+    {% for link in links %}
+        <div style="padding: 10px; background-color: #eee; margin: 10px; text-align: center;">
+            
+            <a href="{{ link.url }}" target="_blank">
+                <h3>{{ link.title }}</h3>
+            </a>
+
+        </div>
+    {% endfor %}
+
+    {% if not links %}
+        <p>Este usuário ainda não cadastrou nenhum link.</p>
+    {% endif %}
+
+</body>
+</html>

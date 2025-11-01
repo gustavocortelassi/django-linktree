@@ -1,0 +1,18 @@
+# Pasta do Ambiente Virtual
+venv/
+
+# Banco de dados
+*.sqlite3
+db.sqlite3
+
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Arquivos de IDE (ex: VSCode, PyCharm)
+.vscode/
+.idea/
+
+# Arquivo de segredos (vamos criar no futuro)
+.env
